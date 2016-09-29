@@ -1,5 +1,3 @@
-Labview Library Driver
-
 POS? - Get Real Position
 Input:
 System number (1)
